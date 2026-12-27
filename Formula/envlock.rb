@@ -1,28 +1,28 @@
 class Envlock < Formula
   desc "Zero-cloud, tamper-evident encryption for .env files"
   homepage "https://github.com/itskdhere/envlock"
-  version "0.11.0"
+  version "0.12.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/itskdhere/envlock/releases/download/v0.11.0/envlock_0.11.0_darwin_arm64.tar.gz"
-      sha256 "fa4d6e139506369e4c9a762214bea18cd8b21af025e227cb75a9d9bdb892dac2"
+      url "https://github.com/itskdhere/envlock/releases/download/v0.12.0/envlock_0.12.0_darwin_arm64.tar.gz"
+      sha256 "be91c25544d3ac205ca6f54de6a81513a3ac53e58a14ad2bd56906c973b3c5b7"
     end
     on_intel do
-      url "https://github.com/itskdhere/envlock/releases/download/v0.11.0/envlock_0.11.0_darwin_amd64.tar.gz"
-      sha256 "dad843fc05fc3837d7f9ce658aea20b68c6766a889663d738d46c5f4a7e659b0"
+      url "https://github.com/itskdhere/envlock/releases/download/v0.12.0/envlock_0.12.0_darwin_amd64.tar.gz"
+      sha256 "6a3dd4d173145dca025afdd06e52bc4459a4696177080115c5b21ae07a04439a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/itskdhere/envlock/releases/download/v0.11.0/envlock_0.11.0_linux_arm64.tar.gz"
-      sha256 "4a3ccf936581ce53edae6d6cd4f688fe11ee47a98b79877148329d74a5a8dc5b"
+      url "https://github.com/itskdhere/envlock/releases/download/v0.12.0/envlock_0.12.0_linux_arm64.tar.gz"
+      sha256 "09332255c186dad176e0fdecaed7e48578fb64ae90a3adce27b42f779a2a7e96"
     end
     on_intel do
-      url "https://github.com/itskdhere/envlock/releases/download/v0.11.0/envlock_0.11.0_linux_amd64.tar.gz"
-      sha256 "39a4ce5c5446f0b53f754badc97ae87723cda34f48a0f76eef14ac359bf1280e"
+      url "https://github.com/itskdhere/envlock/releases/download/v0.12.0/envlock_0.12.0_linux_amd64.tar.gz"
+      sha256 "676334ba4a5e73f1f397578efe6e6379cb098f292696d93a19af155c50ace425"
     end
   end
 
